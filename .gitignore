@@ -1,0 +1,5 @@
+out/
+out2/
+node_modules/
+kit/
+.DS_Store

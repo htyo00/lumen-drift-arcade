@@ -1,0 +1,42 @@
+/* LUMEN DRIFT — page shell. The cabinet frame around the canvas; the game
+   itself draws everything inside the canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #02020a;
+  min-height: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Courier New", monospace;
+}
+
+.cabinet {
+  padding: 18px;
+  background: linear-gradient(180deg, #0d1030, #050510);
+  border: 1px solid #26306b;
+  border-radius: 14px;
+  box-shadow: 0 0 60px rgba(80, 120, 255, 0.25);
+}
+
+#game {
+  display: block;
+  width: min(960px, 96vw);
+  height: auto;
+  border-radius: 8px;
+  cursor: crosshair;
+  background: #050510;
+}
+
+.hint {
+  margin: 10px 2px 0;
+  text-align: center;
+  color: #8fa8c8;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
